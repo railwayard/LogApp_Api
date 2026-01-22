@@ -1,0 +1,25 @@
+# @LogApp.Api_HostAddress = http://localhost:5178
+@baseUrl = http://localhost:5178
+
+### Register User
+POST {{baseUrl}}/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "sanjanams",
+  "password": "12345",
+  "role": "Admin"
+  
+}
+
+
+### Login User
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "sanjy",
+  "password": "12345",
+   "role": "Admin"
+
+}
